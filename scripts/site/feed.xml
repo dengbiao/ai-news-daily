@@ -6,32 +6,8 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:33:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:53:49 GMT</lastBuildDate>
     
-    <item>
-      <title><![CDATA[$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents]]></title>
-      <link>https://arxiv.org/abs/2611.34920v1</link>
-      <description><![CDATA[Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion ...]]></description>
-      <pubDate>Wed, 25 Nov 2026 18:58:42 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches]]></title>
-      <link>https://arxiv.org/abs/2611.34875v1</link>
-      <description><![CDATA[Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribution (DRA), which replays agent trajectories, traces every block (unit) of the...]]></description>
-      <pubDate>Wed, 25 Nov 2026 18:37:06 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents]]></title>
-      <link>https://arxiv.org/abs/2611.34852v1</link>
-      <description><![CDATA[Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how...]]></description>
-      <pubDate>Wed, 25 Nov 2026 18:25:30 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
     <item>
       <title><![CDATA[GPT-6 models demonstrate intrinsic protein-design capabilities]]></title>
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
@@ -85,6 +61,30 @@
       <link>https://openai.com/index/perplexity-and-intelligence</link>
       <description><![CDATA[How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.]]></description>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Combatting adversarial distillation]]></title>
+      <link>https://openai.com/index/combatting-adversarial-distillation</link>
+      <description><![CDATA[OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.]]></description>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Hebbia sees improvements in financial research with GPT-6 Astra]]></title>
+      <link>https://openai.com/business/customer-stories/hebbia</link>
+      <description><![CDATA[Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.]]></description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Can AI help scientists identify promising drug candidates?]]></title>
+      <link>https://openai.com/index/introducing-medchembench</link>
+      <description><![CDATA[MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.]]></description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
