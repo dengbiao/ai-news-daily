@@ -6,14 +6,54 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:30:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:34:49 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools]]></title>
-      <link>https://arxiv.org/abs/2611.37276v1</link>
-      <description><![CDATA[For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question a...]]></description>
-      <pubDate>Fri, 27 Nov 2026 11:14:34 GMT</pubDate>
+      <title><![CDATA[EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training]]></title>
+      <link>https://arxiv.org/abs/2611.41901v1</link>
+      <description><![CDATA[Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight c...]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:59:23 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[MExAS: Measuring Exhaustive Agentic Search]]></title>
+      <link>https://arxiv.org/abs/2611.41869v1</link>
+      <description><![CDATA[Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scal...]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:48:23 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model]]></title>
+      <link>https://arxiv.org/abs/2611.41820v1</link>
+      <description><![CDATA[We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written ...]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:27:01 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[FormalGen: Agentic formalization and verification of physical mechanisms for compositional design]]></title>
+      <link>https://arxiv.org/abs/2611.41809v1</link>
+      <description><![CDATA[Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalG...]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:24:26 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Netomi unlocks the agentic web for the enterprise]]></title>
+      <link>https://openai.com/business/customer-stories/netomi-2026</link>
+      <description><![CDATA[Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[People must remain in control of the future]]></title>
+      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+      <description><![CDATA[OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
@@ -21,14 +61,6 @@
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
       <description><![CDATA[GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.]]></description>
       <pubDate>Tue, 24 Nov 2026 13:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How iFood scales coding agents across 15,000 repositories]]></title>
-      <link>https://openai.com/business/customer-stories/ifood</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
@@ -41,50 +73,18 @@
     </item>
   
     <item>
+      <title><![CDATA[How iFood scales coding agents across 15,000 repositories]]></title>
+      <link>https://openai.com/business/customer-stories/ifood</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
       <title><![CDATA[OpenAI and Cisco introduce Shirudo]]></title>
       <link>https://openai.com/index/introducing-shirudo</link>
       <description><![CDATA[OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.]]></description>
       <pubDate>Mon, 23 Nov 2026 21:20:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Connected intelligence for in-house legal]]></title>
-      <link>https://openai.com/business/learn/connected-intelligence-for-in-house-legal</link>
-      <description><![CDATA[Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.]]></description>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Richpanel helps companies automate 50% of support in 30 days]]></title>
-      <link>https://openai.com/business/customer-stories/richpanel-ai-customer-support</link>
-      <description><![CDATA[Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.]]></description>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Perplexity and Intelligence]]></title>
-      <link>https://openai.com/index/perplexity-and-intelligence</link>
-      <description><![CDATA[How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.]]></description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Combatting adversarial distillation]]></title>
-      <link>https://openai.com/index/combatting-adversarial-distillation</link>
-      <description><![CDATA[OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.]]></description>
-      <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Hebbia sees improvements in financial research with GPT-6 Astra]]></title>
-      <link>https://openai.com/business/customer-stories/hebbia</link>
-      <description><![CDATA[Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.]]></description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   

@@ -1,14 +1,69 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "articles": [
     {
-      "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
-      "description": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question a...",
-      "link": "https://arxiv.org/abs/2611.37276v1",
-      "pubDate": "2026-11-27T11:14:34.000Z",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "description": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight c...",
+      "link": "https://arxiv.org/abs/2611.41901v1",
+      "pubDate": "2026-11-30T18:59:23.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
+      "score": 10
+    },
+    {
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "description": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scal...",
+      "link": "https://arxiv.org/abs/2611.41869v1",
+      "pubDate": "2026-11-30T18:48:23.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "description": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written ...",
+      "link": "https://arxiv.org/abs/2611.41820v1",
+      "pubDate": "2026-11-30T18:27:01.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+      "description": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalG...",
+      "link": "https://arxiv.org/abs/2611.41809v1",
+      "pubDate": "2026-11-30T18:24:26.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "Intel"
+      ],
+      "score": 10
+    },
+    {
+      "title": "People must remain in control of the future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
       "score": 10
     },
     {
@@ -21,16 +76,6 @@
       "entities": [
         "GPT"
       ],
-      "score": 10
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "description": "",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [],
       "score": 10
     },
     {
@@ -47,6 +92,16 @@
       "score": 10
     },
     {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "description": "",
+      "link": "https://openai.com/business/customer-stories/ifood",
+      "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    },
+    {
       "title": "OpenAI and Cisco introduce Shirudo",
       "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
       "link": "https://openai.com/index/introducing-shirudo",
@@ -55,67 +110,6 @@
       "sourceCategory": "company",
       "entities": [
         "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "Intel"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "pubDate": "Sun, 22 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "Intel"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "pubDate": "Fri, 20 Nov 2026 10:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT"
       ],
       "score": 10
     }
