@@ -1,51 +1,73 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "articles": [
     {
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "description": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight c...",
-      "link": "https://arxiv.org/abs/2611.41901v1",
-      "pubDate": "2026-11-30T18:59:23.000Z",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attrib...",
+      "link": "https://arxiv.org/abs/2612.04357v1",
+      "pubDate": "2026-12-02T18:59:45.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "MExAS: Measuring Exhaustive Agentic Search",
-      "description": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scal...",
-      "link": "https://arxiv.org/abs/2611.41869v1",
-      "pubDate": "2026-11-30T18:48:23.000Z",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "description": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bin...",
+      "link": "https://arxiv.org/abs/2612.04309v1",
+      "pubDate": "2026-12-02T18:40:59.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-      "description": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written ...",
-      "link": "https://arxiv.org/abs/2611.41820v1",
-      "pubDate": "2026-11-30T18:27:01.000Z",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "description": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff desi...",
+      "link": "https://arxiv.org/abs/2612.04274v1",
+      "pubDate": "2026-12-02T18:13:56.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
-      "description": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalG...",
-      "link": "https://arxiv.org/abs/2611.41809v1",
-      "pubDate": "2026-11-30T18:24:26.000Z",
-      "source": "ArXiv Sanity - AI",
-      "sourceCategory": "research",
+      "title": "How we measure alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
       "entities": [],
       "score": 10
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
       "source": "OpenAI Blog",
       "sourceCategory": "company",
       "entities": [
@@ -55,57 +77,40 @@
       "score": 10
     },
     {
-      "title": "People must remain in control of the future",
-      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "pubDate": "Wed, 02 Dec 2026 01:05:00 GMT",
       "source": "OpenAI Blog",
       "sourceCategory": "company",
       "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
+        "OpenAI",
         "GPT",
         "ChatGPT"
       ],
       "score": 10
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "description": "",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
       "source": "OpenAI Blog",
       "sourceCategory": "company",
-      "entities": [],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
       "score": 10
     },
     {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "pubDate": "Mon, 23 Nov 2026 21:20:00 GMT",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
       "source": "OpenAI Blog",
       "sourceCategory": "company",
       "entities": [
