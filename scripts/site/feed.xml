@@ -6,29 +6,29 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:10:08 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[Grounded Policy Learning for Computer Use Agents]]></title>
-      <link>https://arxiv.org/abs/2612.04357v1</link>
-      <description><![CDATA[Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attrib...]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:59:45 GMT</pubDate>
+      <title><![CDATA[Agentic Geometric Perception]]></title>
+      <link>https://arxiv.org/abs/2612.06322v1</link>
+      <description><![CDATA[AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual obs...]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:59:57 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface]]></title>
-      <link>https://arxiv.org/abs/2612.04309v1</link>
-      <description><![CDATA[Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bin...]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:40:59 GMT</pubDate>
+      <title><![CDATA[Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.06293v1</link>
+      <description><![CDATA[Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the ...]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:56:49 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[What Survives Preregistered Testing in Multi-Agent Handoffs?]]></title>
-      <link>https://arxiv.org/abs/2612.04274v1</link>
-      <description><![CDATA[A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff desi...]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:13:56 GMT</pubDate>
+      <title><![CDATA[FireAnt: Efficient on-device agentic phone control]]></title>
+      <link>https://arxiv.org/abs/2612.06285v1</link>
+      <description><![CDATA[Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is...]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:54:57 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
