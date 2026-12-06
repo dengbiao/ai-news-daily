@@ -6,7 +6,7 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:18:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:04:14 GMT</lastBuildDate>
     
     <item>
       <title><![CDATA[Agentic Geometric Perception]]></title>
@@ -30,6 +30,14 @@
       <description><![CDATA[Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is...]]></description>
       <pubDate>Thu, 03 Dec 2026 18:54:57 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Joint statement from OpenAI and Anthropic on recent advances in cryptography]]></title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <description><![CDATA[OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.]]></description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
@@ -77,14 +85,6 @@
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
       <description><![CDATA[OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.]]></description>
       <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]></title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <description><![CDATA[OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.]]></description>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
