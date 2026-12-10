@@ -1,54 +1,93 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "articles": [
     {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "description": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation an...",
-      "link": "https://arxiv.org/abs/2612.13684v1",
-      "pubDate": "2026-12-08T18:56:50.000Z",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "description": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and ed...",
+      "link": "https://arxiv.org/abs/2612.15487v1",
+      "pubDate": "2026-12-09T18:58:34.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "description": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. W...",
-      "link": "https://arxiv.org/abs/2612.13678v1",
-      "pubDate": "2026-12-08T18:55:21.000Z",
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "description": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from histori...",
+      "link": "https://arxiv.org/abs/2612.15411v1",
+      "pubDate": "2026-12-09T18:15:47.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "description": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct t...",
-      "link": "https://arxiv.org/abs/2612.13675v1",
-      "pubDate": "2026-12-08T18:54:25.000Z",
+      "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "description": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start mode...",
+      "link": "https://arxiv.org/abs/2612.15396v1",
+      "pubDate": "2026-12-09T18:06:55.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "description": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) ju...",
-      "link": "https://arxiv.org/abs/2612.13673v1",
-      "pubDate": "2026-12-08T18:53:15.000Z",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "description": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gem...",
+      "link": "https://arxiv.org/abs/2612.15395v1",
+      "pubDate": "2026-12-09T18:06:25.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-      "description": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operati...",
-      "link": "https://arxiv.org/abs/2612.13637v1",
-      "pubDate": "2026-12-08T18:24:07.000Z",
+      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "description": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic...",
+      "link": "https://arxiv.org/abs/2612.15388v1",
+      "pubDate": "2026-12-09T17:57:29.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
+      "score": 10
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
       "score": 10
     },
     {
@@ -72,46 +111,6 @@
       "sourceCategory": "company",
       "entities": [
         "GPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT",
-        "ChatGPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT",
-        "ChatGPT"
       ],
       "score": 10
     }

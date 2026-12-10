@@ -6,46 +6,70 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:16:05 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent]]></title>
-      <link>https://arxiv.org/abs/2612.13684v1</link>
-      <description><![CDATA[We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation an...]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:56:50 GMT</pubDate>
+      <title><![CDATA[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim]]></title>
+      <link>https://arxiv.org/abs/2612.15487v1</link>
+      <description><![CDATA[Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and ed...]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:58:34 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation]]></title>
-      <link>https://arxiv.org/abs/2612.13678v1</link>
-      <description><![CDATA[Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. W...]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:55:21 GMT</pubDate>
+      <title><![CDATA[From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail]]></title>
+      <link>https://arxiv.org/abs/2612.15411v1</link>
+      <description><![CDATA[Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as "which lever should I pull, and by how much?" cannot be answered reliably from histori...]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:15:47 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents]]></title>
-      <link>https://arxiv.org/abs/2612.13675v1</link>
-      <description><![CDATA[As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct t...]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:54:25 GMT</pubDate>
+      <title><![CDATA[SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs]]></title>
+      <link>https://arxiv.org/abs/2612.15396v1</link>
+      <description><![CDATA[Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start mode...]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:06:55 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue]]></title>
-      <link>https://arxiv.org/abs/2612.13673v1</link>
-      <description><![CDATA[AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) ju...]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:53:15 GMT</pubDate>
+      <title><![CDATA[Coding Agents Can Hide and Restore Facts in Model Weights]]></title>
+      <link>https://arxiv.org/abs/2612.15395v1</link>
+      <description><![CDATA[Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gem...]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:06:25 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation]]></title>
-      <link>https://arxiv.org/abs/2612.13637v1</link>
-      <description><![CDATA[Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operati...]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:24:07 GMT</pubDate>
+      <title><![CDATA[cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents]]></title>
+      <link>https://arxiv.org/abs/2612.15388v1</link>
+      <description><![CDATA[Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic...]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:57:29 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]></title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <description><![CDATA[Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <description><![CDATA[Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[How much water and electricity does AI use?]]></title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <description><![CDATA[New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
@@ -61,30 +85,6 @@
       <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
       <description><![CDATA[See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.]]></description>
       <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Millennium expands access to OpenAI models and expertise]]></title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <description><![CDATA[Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Joint statement from OpenAI and Anthropic on recent advances in cryptography]]></title>
-      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-      <description><![CDATA[OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.]]></description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Expanding AI access for California’s public servants]]></title>
-      <link>https://openai.com/index/expanding-ai-access-california-government</link>
-      <description><![CDATA[Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.]]></description>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
