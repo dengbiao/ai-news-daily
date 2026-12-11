@@ -1,54 +1,103 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "articles": [
     {
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "description": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and ed...",
-      "link": "https://arxiv.org/abs/2612.15487v1",
-      "pubDate": "2026-12-09T18:58:34.000Z",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "description": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and...",
+      "link": "https://arxiv.org/abs/2612.17347v1",
+      "pubDate": "2026-12-10T18:59:59.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-      "description": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from histori...",
-      "link": "https://arxiv.org/abs/2612.15411v1",
-      "pubDate": "2026-12-09T18:15:47.000Z",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "description": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors an...",
+      "link": "https://arxiv.org/abs/2612.17336v1",
+      "pubDate": "2026-12-10T18:59:33.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
-      "description": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start mode...",
-      "link": "https://arxiv.org/abs/2612.15396v1",
-      "pubDate": "2026-12-09T18:06:55.000Z",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "description": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Min...",
+      "link": "https://arxiv.org/abs/2612.17333v1",
+      "pubDate": "2026-12-10T18:59:30.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
-      "description": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gem...",
-      "link": "https://arxiv.org/abs/2612.15395v1",
-      "pubDate": "2026-12-09T18:06:25.000Z",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "description": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, s...",
+      "link": "https://arxiv.org/abs/2612.17319v1",
+      "pubDate": "2026-12-10T18:57:36.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
-      "description": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic...",
-      "link": "https://arxiv.org/abs/2612.15388v1",
-      "pubDate": "2026-12-09T17:57:29.000Z",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "description": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at lon...",
+      "link": "https://arxiv.org/abs/2612.17271v1",
+      "pubDate": "2026-12-10T18:41:41.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Investing in San Francisco",
+      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT"
+      ],
       "score": 10
     },
     {
@@ -62,55 +111,6 @@
         "OpenAI",
         "GPT",
         "ChatGPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT",
-        "ChatGPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT"
       ],
       "score": 10
     }

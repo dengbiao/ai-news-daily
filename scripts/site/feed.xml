@@ -6,46 +6,78 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:16:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:56:01 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim]]></title>
-      <link>https://arxiv.org/abs/2612.15487v1</link>
-      <description><![CDATA[Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and ed...]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:58:34 GMT</pubDate>
+      <title><![CDATA[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search]]></title>
+      <link>https://arxiv.org/abs/2612.17347v1</link>
+      <description><![CDATA[Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and...]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:59:59 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail]]></title>
-      <link>https://arxiv.org/abs/2612.15411v1</link>
-      <description><![CDATA[Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as "which lever should I pull, and by how much?" cannot be answered reliably from histori...]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:15:47 GMT</pubDate>
+      <title><![CDATA[Agentic Video Motion Editing with Point Tracks]]></title>
+      <link>https://arxiv.org/abs/2612.17336v1</link>
+      <description><![CDATA[Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors an...]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:59:33 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs]]></title>
-      <link>https://arxiv.org/abs/2612.15396v1</link>
-      <description><![CDATA[Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start mode...]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:06:55 GMT</pubDate>
+      <title><![CDATA[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?]]></title>
+      <link>https://arxiv.org/abs/2612.17333v1</link>
+      <description><![CDATA[AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Min...]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:59:30 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Coding Agents Can Hide and Restore Facts in Model Weights]]></title>
-      <link>https://arxiv.org/abs/2612.15395v1</link>
-      <description><![CDATA[Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gem...]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:06:25 GMT</pubDate>
+      <title><![CDATA[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models]]></title>
+      <link>https://arxiv.org/abs/2612.17319v1</link>
+      <description><![CDATA[On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, s...]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:57:36 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents]]></title>
-      <link>https://arxiv.org/abs/2612.15388v1</link>
-      <description><![CDATA[Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic...]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:57:29 GMT</pubDate>
+      <title><![CDATA[Intervened partial replay for multi-turn agent trajectory repair]]></title>
+      <link>https://arxiv.org/abs/2612.17271v1</link>
+      <description><![CDATA[The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at lon...]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:41:41 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Investing in San Francisco]]></title>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <description><![CDATA[OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Honoring human rights defenders]]></title>
+      <link>https://openai.com/index/honoring-human-rights-defenders</link>
+      <description><![CDATA[On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Additional privacy information for Australian users]]></title>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <description><![CDATA[Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Reconstructing molecular structures with AI]]></title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <description><![CDATA[OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.]]></description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
@@ -53,38 +85,6 @@
       <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
       <description><![CDATA[Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.]]></description>
       <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
-      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-      <description><![CDATA[Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How much water and electricity does AI use?]]></title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <description><![CDATA[New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Scaling a coordinated response to critical vulnerabilities]]></title>
-      <link>https://openai.com/index/vulnerability-response-with-ai</link>
-      <description><![CDATA[Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Perplexity builds and secures AI search with Codex and Daybreak]]></title>
-      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
-      <description><![CDATA[See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
