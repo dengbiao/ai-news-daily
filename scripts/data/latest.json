@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "articles": [
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -52,6 +52,30 @@
       "score": 10
     },
     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
       "title": "Investing in San Francisco",
       "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "link": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -84,33 +108,6 @@
       "sourceCategory": "company",
       "entities": [
         "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT",
-        "ChatGPT"
       ],
       "score": 10
     }
