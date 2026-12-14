@@ -6,45 +6,61 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:53:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:43:10 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search]]></title>
-      <link>https://arxiv.org/abs/2612.17347v1</link>
-      <description><![CDATA[Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and...]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:59:59 GMT</pubDate>
+      <title><![CDATA[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation]]></title>
+      <link>https://arxiv.org/abs/2612.19034v1</link>
+      <description><![CDATA[Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining th...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:59:41 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Agentic Video Motion Editing with Point Tracks]]></title>
-      <link>https://arxiv.org/abs/2612.17336v1</link>
-      <description><![CDATA[Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors an...]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:59:33 GMT</pubDate>
+      <title><![CDATA[Beyond Compliance: Norm Internalisation in Multi-Agent Systems]]></title>
+      <link>https://arxiv.org/abs/2612.19031v1</link>
+      <description><![CDATA[Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanct...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:59:07 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?]]></title>
-      <link>https://arxiv.org/abs/2612.17333v1</link>
-      <description><![CDATA[AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Min...]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:59:30 GMT</pubDate>
+      <title><![CDATA[A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies]]></title>
+      <link>https://arxiv.org/abs/2612.19026v1</link>
+      <description><![CDATA[Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impa...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:58:44 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models]]></title>
-      <link>https://arxiv.org/abs/2612.17319v1</link>
-      <description><![CDATA[On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, s...]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:57:36 GMT</pubDate>
+      <title><![CDATA[PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics]]></title>
+      <link>https://arxiv.org/abs/2612.19022v1</link>
+      <description><![CDATA[Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and com...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:57:36 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Intervened partial replay for multi-turn agent trajectory repair]]></title>
-      <link>https://arxiv.org/abs/2612.17271v1</link>
-      <description><![CDATA[The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at lon...]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:41:41 GMT</pubDate>
+      <title><![CDATA[Containing Rogue AI Swarms with Defender Agents]]></title>
+      <link>https://arxiv.org/abs/2612.18956v1</link>
+      <description><![CDATA[In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untest...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:21:47 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement]]></title>
+      <link>https://arxiv.org/abs/2612.18949v1</link>
+      <description><![CDATA[We examined whether the uncertainty of an automated NOVA classifier corresponds to disagreement among expert raters. Nutrient and ingredient models were developed in a family-stratified analytic sample of 120,058 Open Food Facts products, using product-family-grouped training, calibration and tes...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:15:59 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges]]></title>
+      <link>https://arxiv.org/abs/2612.18928v1</link>
+      <description><![CDATA[Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, an...]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:01:24 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
@@ -69,22 +85,6 @@
       <link>https://openai.com/index/investing-in-san-francisco-housing</link>
       <description><![CDATA[OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.]]></description>
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Honoring human rights defenders]]></title>
-      <link>https://openai.com/index/honoring-human-rights-defenders</link>
-      <description><![CDATA[On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Additional privacy information for Australian users]]></title>
-      <link>https://openai.com/policies/au-privacy-information</link>
-      <description><![CDATA[Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
