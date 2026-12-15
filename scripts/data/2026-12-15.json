@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "description": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not....",
+      "link": "https://arxiv.org/abs/2612.22959v1",
+      "pubDate": "2026-12-14T18:59:36.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "description": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world st...",
+      "link": "https://arxiv.org/abs/2612.22951v1",
+      "pubDate": "2026-12-14T18:59:05.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "The judgement bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "Intel"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Meet Skydive",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "link": "https://openai.com/index/meet-skydive",
+      "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "Intel"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Is insurance the answer?",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    }
+  ]
+}
