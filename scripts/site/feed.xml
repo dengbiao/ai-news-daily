@@ -6,29 +6,53 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:35:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:11:58 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots]]></title>
-      <link>https://arxiv.org/abs/2612.22959v1</link>
-      <description><![CDATA[Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not....]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:59:36 GMT</pubDate>
+      <title><![CDATA[ReSight: Agentic Tracking for Referring Video Object Segmentation]]></title>
+      <link>https://arxiv.org/abs/2612.25148v1</link>
+      <description><![CDATA[Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We...]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:59:39 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go]]></title>
-      <link>https://arxiv.org/abs/2612.22951v1</link>
-      <description><![CDATA[We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world st...]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:59:05 GMT</pubDate>
+      <title><![CDATA[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents]]></title>
+      <link>https://arxiv.org/abs/2612.25122v1</link>
+      <description><![CDATA[Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memoriza...]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:54:04 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[The judgement bubble]]></title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <description><![CDATA[Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context]]></title>
+      <link>https://arxiv.org/abs/2612.25099v1</link>
+      <description><![CDATA[Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outp...]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:44:49 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[AnchorOpt: Structured Runtime Optimization in Agent Harnesses]]></title>
+      <link>https://arxiv.org/abs/2612.25069v1</link>
+      <description><![CDATA[Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies...]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:36:47 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory]]></title>
+      <link>https://arxiv.org/abs/2612.25039v1</link>
+      <description><![CDATA[A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store agains...]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:20:59 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[How Deutsche Telekom turns conversation into connection]]></title>
+      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+      <description><![CDATA[Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
@@ -36,6 +60,14 @@
       <title><![CDATA[Dynamic Weird Machine Programming]]></title>
       <link>https://openai.com/index/dynamic-weird-machine-programming</link>
       <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[The judgement bubble]]></title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <description><![CDATA[Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]></description>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
@@ -53,38 +85,6 @@
       <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
       <description><![CDATA[Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.]]></description>
       <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]></title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <description><![CDATA[Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.]]></description>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Meet Skydive]]></title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <description><![CDATA[Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Preserving human understanding in the age of superintelligence]]></title>
-      <link>https://openai.com/index/preserving-human-understanding</link>
-      <description><![CDATA[OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Is insurance the answer?]]></title>
-      <link>https://openai.com/index/is-insurance-the-answer</link>
-      <description><![CDATA[Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
