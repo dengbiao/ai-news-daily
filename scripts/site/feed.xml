@@ -6,45 +6,29 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:11:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:52:22 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[ReSight: Agentic Tracking for Referring Video Object Segmentation]]></title>
-      <link>https://arxiv.org/abs/2612.25148v1</link>
-      <description><![CDATA[Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We...]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:59:39 GMT</pubDate>
+      <title><![CDATA[Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents]]></title>
+      <link>https://arxiv.org/abs/2612.26947v1</link>
+      <description><![CDATA[Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entrop...]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:51:48 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents]]></title>
-      <link>https://arxiv.org/abs/2612.25122v1</link>
-      <description><![CDATA[Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memoriza...]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:54:04 GMT</pubDate>
+      <title><![CDATA[ACES: Specializing Query Engines with AI Agents under Assumption Contracts]]></title>
+      <link>https://arxiv.org/abs/2612.26905v1</link>
+      <description><![CDATA[LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-special...]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:30:46 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context]]></title>
-      <link>https://arxiv.org/abs/2612.25099v1</link>
-      <description><![CDATA[Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outp...]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:44:49 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[AnchorOpt: Structured Runtime Optimization in Agent Harnesses]]></title>
-      <link>https://arxiv.org/abs/2612.25069v1</link>
-      <description><![CDATA[Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies...]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:36:47 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory]]></title>
-      <link>https://arxiv.org/abs/2612.25039v1</link>
-      <description><![CDATA[A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store agains...]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:20:59 GMT</pubDate>
+      <title><![CDATA[ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.26870v1</link>
+      <description><![CDATA[Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in...]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:12:01 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
@@ -85,6 +69,22 @@
       <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
       <description><![CDATA[Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.]]></description>
       <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]></title>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <description><![CDATA[Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.]]></description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Meet Skydive]]></title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <description><![CDATA[Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
