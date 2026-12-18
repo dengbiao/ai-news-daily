@@ -1,34 +1,82 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "articles": [
     {
-      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
-      "description": "Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entrop...",
-      "link": "https://arxiv.org/abs/2612.26947v1",
-      "pubDate": "2026-12-16T16:51:48.000Z",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "description": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise...",
+      "link": "https://arxiv.org/abs/2612.28470v1",
+      "pubDate": "2026-12-17T12:02:51.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
-      "description": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-special...",
-      "link": "https://arxiv.org/abs/2612.26905v1",
-      "pubDate": "2026-12-16T16:30:46.000Z",
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "description": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization a...",
+      "link": "https://arxiv.org/abs/2612.28456v1",
+      "pubDate": "2026-12-17T11:56:05.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
-      "description": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in...",
-      "link": "https://arxiv.org/abs/2612.26870v1",
-      "pubDate": "2026-12-16T16:12:01.000Z",
+      "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+      "description": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repai...",
+      "link": "https://arxiv.org/abs/2612.28436v1",
+      "pubDate": "2026-12-17T11:32:45.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+      "description": "A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a s...",
+      "link": "https://arxiv.org/abs/2612.28434v1",
+      "pubDate": "2026-12-17T11:30:43.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "description": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient compositi...",
+      "link": "https://arxiv.org/abs/2612.28372v1",
+      "pubDate": "2026-12-17T10:45:54.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Global post-election report",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "link": "https://openai.com/index/global-post-election-report",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT",
+        "ChatGPT"
+      ],
       "score": 10
     },
     {
@@ -40,19 +88,6 @@
       "sourceCategory": "company",
       "entities": [
         "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT"
       ],
       "score": 10
     },
@@ -69,49 +104,15 @@
       "score": 10
     },
     {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [],
-      "score": 10
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "title": "Dynamic Weird Machine Programming",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
       "source": "OpenAI Blog",
       "sourceCategory": "company",
       "entities": [
+        "OpenAI",
         "GPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Meet Skydive",
-      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "link": "https://openai.com/index/meet-skydive",
-      "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "GPT",
-        "ChatGPT"
       ],
       "score": 10
     }

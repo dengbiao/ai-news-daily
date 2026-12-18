@@ -6,30 +6,62 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:52:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:09:22 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents]]></title>
-      <link>https://arxiv.org/abs/2612.26947v1</link>
-      <description><![CDATA[Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entrop...]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:51:48 GMT</pubDate>
+      <title><![CDATA[PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription]]></title>
+      <link>https://arxiv.org/abs/2612.28470v1</link>
+      <description><![CDATA[Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise...]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:02:51 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[ACES: Specializing Query Engines with AI Agents under Assumption Contracts]]></title>
-      <link>https://arxiv.org/abs/2612.26905v1</link>
-      <description><![CDATA[LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-special...]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:30:46 GMT</pubDate>
+      <title><![CDATA[When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents]]></title>
+      <link>https://arxiv.org/abs/2612.28456v1</link>
+      <description><![CDATA[Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization a...]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:56:05 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning]]></title>
-      <link>https://arxiv.org/abs/2612.26870v1</link>
-      <description><![CDATA[Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in...]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:12:01 GMT</pubDate>
+      <title><![CDATA[RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation]]></title>
+      <link>https://arxiv.org/abs/2612.28436v1</link>
+      <description><![CDATA[Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repai...]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:32:45 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11]]></title>
+      <link>https://arxiv.org/abs/2612.28434v1</link>
+      <description><![CDATA[A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a s...]]></description>
+      <pubDate>Thu, 17 Dec 2026 11:30:43 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems]]></title>
+      <link>https://arxiv.org/abs/2612.28372v1</link>
+      <description><![CDATA[Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient compositi...]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:45:54 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Global post-election report]]></title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <description><![CDATA[OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[PerfectTed is making AI everyone’s advantage]]></title>
+      <link>https://openai.com/business/customer-stories/perfectted</link>
+      <description><![CDATA[Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
@@ -37,14 +69,6 @@
       <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
       <description><![CDATA[Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]></description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Dynamic Weird Machine Programming]]></title>
-      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-      <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
@@ -57,34 +81,10 @@
     </item>
   
     <item>
-      <title><![CDATA[AI use is accelerating. So is the gap between companies.]]></title>
-      <link>https://openai.com/index/enterprise-ai-in-2027</link>
-      <description><![CDATA[Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.]]></description>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How Meesho lets AI clear low-risk pull requests]]></title>
-      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
-      <description><![CDATA[Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]></title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <description><![CDATA[Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.]]></description>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Meet Skydive]]></title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <description><![CDATA[Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[Dynamic Weird Machine Programming]]></title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description><![CDATA[OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
