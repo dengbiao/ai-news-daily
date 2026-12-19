@@ -1,54 +1,115 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "articles": [
     {
-      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-      "description": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise...",
-      "link": "https://arxiv.org/abs/2612.28470v1",
-      "pubDate": "2026-12-17T12:02:51.000Z",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Fr...",
+      "link": "https://arxiv.org/abs/2612.29424v1",
+      "pubDate": "2026-12-17T18:58:00.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
-      "description": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization a...",
-      "link": "https://arxiv.org/abs/2612.28456v1",
-      "pubDate": "2026-12-17T11:56:05.000Z",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "description": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask un...",
+      "link": "https://arxiv.org/abs/2612.29395v1",
+      "pubDate": "2026-12-17T18:51:12.000Z",
       "source": "ArXiv Sanity - AI",
       "sourceCategory": "research",
       "entities": [],
       "score": 10
     },
     {
-      "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
-      "description": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repai...",
-      "link": "https://arxiv.org/abs/2612.28436v1",
-      "pubDate": "2026-12-17T11:32:45.000Z",
-      "source": "ArXiv Sanity - AI",
-      "sourceCategory": "research",
-      "entities": [],
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
       "score": 10
     },
     {
-      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
-      "description": "A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a s...",
-      "link": "https://arxiv.org/abs/2612.28434v1",
-      "pubDate": "2026-12-17T11:30:43.000Z",
-      "source": "ArXiv Sanity - AI",
-      "sourceCategory": "research",
-      "entities": [],
+      "title": "How we built Intelligent UI in ChatGPT",
+      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "Intel",
+        "GPT",
+        "ChatGPT"
+      ],
       "score": 10
     },
     {
-      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
-      "description": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient compositi...",
-      "link": "https://arxiv.org/abs/2612.28372v1",
-      "pubDate": "2026-12-17T10:45:54.000Z",
-      "source": "ArXiv Sanity - AI",
-      "sourceCategory": "research",
-      "entities": [],
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Market beyond your means",
+      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
       "score": 10
     },
     {
@@ -62,57 +123,6 @@
         "OpenAI",
         "GPT",
         "ChatGPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT",
-        "ChatGPT"
-      ],
-      "score": 10
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI"
-      ],
-      "score": 10
-    },
-    {
-      "title": "The judgement bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "Intel"
-      ],
-      "score": 10
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI Blog",
-      "sourceCategory": "company",
-      "entities": [
-        "OpenAI",
-        "GPT"
       ],
       "score": 10
     }
