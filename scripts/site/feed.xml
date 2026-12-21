@@ -6,24 +6,8 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:53:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:13:48 GMT</lastBuildDate>
     
-    <item>
-      <title><![CDATA[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation]]></title>
-      <link>https://arxiv.org/abs/2612.29424v1</link>
-      <description><![CDATA[Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Fr...]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:58:00 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility]]></title>
-      <link>https://arxiv.org/abs/2612.29395v1</link>
-      <description><![CDATA[Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask un...]]></description>
-      <pubDate>Thu, 17 Dec 2026 18:51:12 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
     <item>
       <title><![CDATA[Staying in the loop: Measuring human oversight of agent-mediated AI research]]></title>
       <link>https://openai.com/index/human-oversight-of-ai-research</link>
@@ -85,6 +69,22 @@
       <link>https://openai.com/index/global-post-election-report</link>
       <description><![CDATA[OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.]]></description>
       <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[PerfectTed is making AI everyone’s advantage]]></title>
+      <link>https://openai.com/business/customer-stories/perfectted</link>
+      <description><![CDATA[Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[How Deutsche Telekom turns conversation into connection]]></title>
+      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+      <description><![CDATA[Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
