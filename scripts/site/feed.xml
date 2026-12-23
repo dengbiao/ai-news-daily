@@ -6,8 +6,48 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:45:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:00:43 GMT</lastBuildDate>
     
+    <item>
+      <title><![CDATA[OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.36580v1</link>
+      <description><![CDATA[Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio-visual token redundancy. Existing token compression methods often discard reasoning-critical evidence, as sparse final-answer rewards fail to supervise intermediate thinking processes. We propose \text...]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:58:50 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.36543v1</link>
+      <description><![CDATA[FinReason Cup 2026 Task 1 evaluates whether systems can answer financial questions and compute the intermediate quantities needed for their answers. Each question supplies the financial facts and specifies the results to submit. We use FinChain problems covering 58 topics in 12 domains and comput...]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:31:40 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]></title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <description><![CDATA[Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.]]></description>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Opening an OpenAI Office in Canada]]></title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
     <item>
       <title><![CDATA[Introducing OpenAI Voyager]]></title>
       <link>https://openai.com/index/voyager</link>
@@ -45,46 +85,6 @@
       <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
       <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Staying in the loop: Measuring human oversight of agent-mediated AI research]]></title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <description><![CDATA[OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.]]></description>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[How we built Intelligent UI in ChatGPT]]></title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <description><![CDATA[Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Introducing GPT-Live-1.2 with full-duplex video]]></title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <description><![CDATA[GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.]]></description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[From better models to faster inference with Etched]]></title>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <description><![CDATA[OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Qodo reviews code 1.5x as fast with 50% fewer tokens]]></title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <description><![CDATA[GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.]]></description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
