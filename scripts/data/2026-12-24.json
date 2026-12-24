@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "title": "Animating worlds",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "link": "https://openai.com/index/animating-worlds",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "link": "https://openai.com/index/voyager",
+      "pubDate": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "pubDate": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "The next generation of game development",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "pubDate": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI",
+        "GPT"
+      ],
+      "score": 10
+    }
+  ]
+}

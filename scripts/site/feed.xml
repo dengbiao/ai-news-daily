@@ -6,22 +6,22 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:05:42 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning]]></title>
-      <link>https://arxiv.org/abs/2612.36580v1</link>
-      <description><![CDATA[Omni-modal large language models (OmniLLMs) suffer from high inference costs due to dense audio-visual token redundancy. Existing token compression methods often discard reasoning-critical evidence, as sparse final-answer rewards fail to supervise intermediate thinking processes. We propose \text...]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:58:50 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
+      <title><![CDATA[Animating worlds]]></title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <description><![CDATA[A deeper preview of how artists can use AI to create and refine fully editable animations.]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
-      <title><![CDATA[Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning]]></title>
-      <link>https://arxiv.org/abs/2612.36543v1</link>
-      <description><![CDATA[FinReason Cup 2026 Task 1 evaluates whether systems can answer financial questions and compute the intermediate quantities needed for their answers. Each question supplies the financial facts and specifies the results to submit. We use FinChain problems covering 58 topics in 12 domains and comput...]]></description>
-      <pubDate>Tue, 22 Dec 2026 08:31:40 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
+      <title><![CDATA[A Sonnet for Another Machine]]></title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <description><![CDATA[OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
     </item>
   
     <item>
