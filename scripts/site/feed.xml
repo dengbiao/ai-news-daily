@@ -6,8 +6,64 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:05:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:53:06 GMT</lastBuildDate>
     
+    <item>
+      <title><![CDATA[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss]]></title>
+      <link>https://arxiv.org/abs/2612.41406v1</link>
+      <description><![CDATA[Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memor...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:43:14 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses]]></title>
+      <link>https://arxiv.org/abs/2612.41397v1</link>
+      <description><![CDATA[A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:37:23 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents]]></title>
+      <link>https://arxiv.org/abs/2612.41368v1</link>
+      <description><![CDATA[Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General A...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:21:59 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows]]></title>
+      <link>https://arxiv.org/abs/2612.41332v1</link>
+      <description><![CDATA[Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-ai...]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:55:10 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State]]></title>
+      <link>https://arxiv.org/abs/2612.41317v1</link>
+      <description><![CDATA[An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY de...]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:45:44 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers]]></title>
+      <link>https://arxiv.org/abs/2612.41316v1</link>
+      <description><![CDATA[The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal dete...]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:42:26 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions]]></title>
+      <link>https://arxiv.org/abs/2612.41301v1</link>
+      <description><![CDATA[Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit...]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:33:01 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
     <item>
       <title><![CDATA[Animating worlds]]></title>
       <link>https://openai.com/index/animating-worlds</link>
@@ -29,62 +85,6 @@
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
       <description><![CDATA[Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.]]></description>
       <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Opening an OpenAI Office in Canada]]></title>
-      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-      <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Introducing OpenAI Voyager]]></title>
-      <link>https://openai.com/index/voyager</link>
-      <description><![CDATA[OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]></title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <description><![CDATA[In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[The next generation of game development]]></title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]></title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <description><![CDATA[With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
