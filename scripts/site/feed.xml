@@ -6,8 +6,32 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:53:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:50:14 GMT</lastBuildDate>
     
+    <item>
+      <title><![CDATA[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents]]></title>
+      <link>https://arxiv.org/abs/2612.41437v1</link>
+      <description><![CDATA[Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces varia...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:58:11 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure]]></title>
+      <link>https://arxiv.org/abs/2612.41435v1</link>
+      <description><![CDATA[Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of ...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:57:07 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.41432v1</link>
+      <description><![CDATA[Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this loop...]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:56:31 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
     <item>
       <title><![CDATA[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss]]></title>
       <link>https://arxiv.org/abs/2612.41406v1</link>
@@ -33,38 +57,6 @@
     </item>
   
     <item>
-      <title><![CDATA[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows]]></title>
-      <link>https://arxiv.org/abs/2612.41332v1</link>
-      <description><![CDATA[Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-ai...]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:55:10 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State]]></title>
-      <link>https://arxiv.org/abs/2612.41317v1</link>
-      <description><![CDATA[An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY de...]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:45:44 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers]]></title>
-      <link>https://arxiv.org/abs/2612.41316v1</link>
-      <description><![CDATA[The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal dete...]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:42:26 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions]]></title>
-      <link>https://arxiv.org/abs/2612.41301v1</link>
-      <description><![CDATA[Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit...]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:33:01 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
       <title><![CDATA[Animating worlds]]></title>
       <link>https://openai.com/index/animating-worlds</link>
       <description><![CDATA[A deeper preview of how artists can use AI to create and refine fully editable animations.]]></description>
@@ -85,6 +77,14 @@
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
       <description><![CDATA[Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.]]></description>
       <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[An update on OpenAI’s approach to safety cases]]></title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
