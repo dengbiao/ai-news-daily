@@ -6,53 +6,45 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:36:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:07:01 GMT</lastBuildDate>
     
     <item>
-      <title><![CDATA[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents]]></title>
-      <link>https://arxiv.org/abs/2612.41437v1</link>
-      <description><![CDATA[Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces varia...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:58:11 GMT</pubDate>
+      <title><![CDATA[RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions]]></title>
+      <link>https://arxiv.org/abs/2612.43463v1</link>
+      <description><![CDATA[Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent. We show that it can fail. Given the same 9B backbone and 59 tools, two recent fram...]]></description>
+      <pubDate>Sun, 27 Dec 2026 11:32:05 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure]]></title>
-      <link>https://arxiv.org/abs/2612.41435v1</link>
-      <description><![CDATA[Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of ...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:57:07 GMT</pubDate>
+      <title><![CDATA[PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?]]></title>
+      <link>https://arxiv.org/abs/2612.43456v1</link>
+      <description><![CDATA[Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in t...]]></description>
+      <pubDate>Sun, 27 Dec 2026 11:16:53 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning]]></title>
-      <link>https://arxiv.org/abs/2612.41432v1</link>
-      <description><![CDATA[Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this loop...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:56:31 GMT</pubDate>
+      <title><![CDATA[Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations]]></title>
+      <link>https://arxiv.org/abs/2612.43451v1</link>
+      <description><![CDATA[Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of sp...]]></description>
+      <pubDate>Sun, 27 Dec 2026 11:05:22 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss]]></title>
-      <link>https://arxiv.org/abs/2612.41406v1</link>
-      <description><![CDATA[Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memor...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:43:14 GMT</pubDate>
+      <title><![CDATA[MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?]]></title>
+      <link>https://arxiv.org/abs/2612.43443v1</link>
+      <description><![CDATA[A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together. Each of its 100 tasks reconstructs a decision from...]]></description>
+      <pubDate>Sun, 27 Dec 2026 10:45:58 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
     <item>
-      <title><![CDATA[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses]]></title>
-      <link>https://arxiv.org/abs/2612.41397v1</link>
-      <description><![CDATA[A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:37:23 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents]]></title>
-      <link>https://arxiv.org/abs/2612.41368v1</link>
-      <description><![CDATA[Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General A...]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:21:59 GMT</pubDate>
+      <title><![CDATA[Human-Scene Graph: Agentic Body-Aware Spatial Reasoning]]></title>
+      <link>https://arxiv.org/abs/2612.43410v1</link>
+      <description><![CDATA[AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation. Their joint metric relationships over time remain insufficiently evaluated. We introduce Human-Scene QA 5K, t...]]></description>
+      <pubDate>Sun, 27 Dec 2026 09:55:05 GMT</pubDate>
       <source>ArXiv Sanity - AI</source>
     </item>
   
@@ -85,6 +77,14 @@
       <link>https://openai.com/index/openai-safety-cases-update</link>
       <description><![CDATA[OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Opening an OpenAI Office in Canada]]></title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
