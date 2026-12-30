@@ -6,48 +6,8 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:14:37 GMT</lastBuildDate>
     
-    <item>
-      <title><![CDATA[RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions]]></title>
-      <link>https://arxiv.org/abs/2612.43463v1</link>
-      <description><![CDATA[Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent. We show that it can fail. Given the same 9B backbone and 59 tools, two recent fram...]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:32:05 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?]]></title>
-      <link>https://arxiv.org/abs/2612.43456v1</link>
-      <description><![CDATA[Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in t...]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:16:53 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations]]></title>
-      <link>https://arxiv.org/abs/2612.43451v1</link>
-      <description><![CDATA[Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of sp...]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:05:22 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?]]></title>
-      <link>https://arxiv.org/abs/2612.43443v1</link>
-      <description><![CDATA[A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together. Each of its 100 tasks reconstructs a decision from...]]></description>
-      <pubDate>Sun, 27 Dec 2026 10:45:58 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Human-Scene Graph: Agentic Body-Aware Spatial Reasoning]]></title>
-      <link>https://arxiv.org/abs/2612.43410v1</link>
-      <description><![CDATA[AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation. Their joint metric relationships over time remain insufficiently evaluated. We introduce Human-Scene QA 5K, t...]]></description>
-      <pubDate>Sun, 27 Dec 2026 09:55:05 GMT</pubDate>
-      <source>ArXiv Sanity - AI</source>
-    </item>
-  
     <item>
       <title><![CDATA[Animating worlds]]></title>
       <link>https://openai.com/index/animating-worlds</link>
@@ -85,6 +45,46 @@
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
       <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Introducing OpenAI Voyager]]></title>
+      <link>https://openai.com/index/voyager</link>
+      <description><![CDATA[OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]></title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <description><![CDATA[In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[The next generation of game development]]></title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]></title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <description><![CDATA[With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI Blog</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
