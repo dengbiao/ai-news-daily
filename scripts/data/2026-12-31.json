@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "description": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games ...",
+      "link": "https://arxiv.org/abs/2612.48927v1",
+      "pubDate": "2026-12-30T17:30:49.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "description": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This ...",
+      "link": "https://arxiv.org/abs/2612.48917v1",
+      "pubDate": "2026-12-30T17:26:34.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "description": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. W...",
+      "link": "https://arxiv.org/abs/2612.48915v1",
+      "pubDate": "2026-12-30T17:25:50.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "What Must an Agent Remember to Undo Its Work?",
+      "description": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit...",
+      "link": "https://arxiv.org/abs/2612.48887v1",
+      "pubDate": "2026-12-30T17:10:46.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "description": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and re...",
+      "link": "https://arxiv.org/abs/2612.48797v1",
+      "pubDate": "2026-12-30T16:34:07.000Z",
+      "source": "ArXiv Sanity - AI",
+      "sourceCategory": "research",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "Animating worlds",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "link": "https://openai.com/index/animating-worlds",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [],
+      "score": 10
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "score": 10
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI Blog",
+      "sourceCategory": "company",
+      "entities": [
+        "OpenAI"
+      ],
+      "score": 10
+    }
+  ]
+}

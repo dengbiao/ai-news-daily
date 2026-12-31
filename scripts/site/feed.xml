@@ -6,8 +6,48 @@
     <link>https://dengbiao.github.io/</link>
     <atom:link href="https://dengbiao.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:14:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:15:10 GMT</lastBuildDate>
     
+    <item>
+      <title><![CDATA[AI Agents Replacing Human Players: Application in Game Balancing]]></title>
+      <link>https://arxiv.org/abs/2612.48927v1</link>
+      <description><![CDATA[Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games ...]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:30:49 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala]]></title>
+      <link>https://arxiv.org/abs/2612.48917v1</link>
+      <description><![CDATA[Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This ...]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:26:34 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses]]></title>
+      <link>https://arxiv.org/abs/2612.48915v1</link>
+      <description><![CDATA[When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. W...]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:25:50 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[What Must an Agent Remember to Undo Its Work?]]></title>
+      <link>https://arxiv.org/abs/2612.48887v1</link>
+      <description><![CDATA[An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit...]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:10:46 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
+    <item>
+      <title><![CDATA[Self-evolving AI agents acquire and transfer experimental know-how]]></title>
+      <link>https://arxiv.org/abs/2612.48797v1</link>
+      <description><![CDATA[Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and re...]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:34:07 GMT</pubDate>
+      <source>ArXiv Sanity - AI</source>
+    </item>
+  
     <item>
       <title><![CDATA[Animating worlds]]></title>
       <link>https://openai.com/index/animating-worlds</link>
@@ -45,46 +85,6 @@
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
       <description><![CDATA[OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]></description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Introducing OpenAI Voyager]]></title>
-      <link>https://openai.com/index/voyager</link>
-      <description><![CDATA[OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.]]></description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]></title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <description><![CDATA[In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[The next generation of game development]]></title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <description><![CDATA[OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]></title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <description><![CDATA[With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <source>OpenAI Blog</source>
-    </item>
-  
-    <item>
-      <title><![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]></title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <description><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <source>OpenAI Blog</source>
     </item>
   
